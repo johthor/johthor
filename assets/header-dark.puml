@@ -1,11 +1,26 @@
 @startuml
+!$Element_FontColor = "#e6edf3"
+!$Element_BackgroundColor = "transparent"
+!$Element_Shadowing = "false"
+
+!$Actor_IconColor = "#e6edf3"
+!$Object_IconColor = "#e6edf3"
+
+!$Boundary_BorderColor = "#8b949e"
+
+!$Activity_Color = "#8b949e"
+!$Step_BackgroundColor = "#66fcf1"
+!$Step_FontColor = "#0b0c10"
+
+!$Note_BackgroundColor = "#21262d"
+!$Note_BorderColor = "#8b949e"
+
 !include <domainstory/domainStory>
 
 skinparam backgroundColor transparent
 skinparam shadowing false
 skinparam defaultFontName "SansSerif"
-skinparam defaultFontColor #E6EDF3
-skinparam ArrowColor #8B949E
+skinparam defaultFontColor #e6edf3
 
 Person(Dev, "Johannes\n(johthor)")
 System(Code, "Code &\nArchitecture")
