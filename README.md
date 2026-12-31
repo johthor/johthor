@@ -12,9 +12,9 @@ I'm a software developer originally from near Lübeck, now based in Leipzig, Ger
 - 👯 I’m open to collaborating on tooling and documentation in these areas
 - 😄 Pronouns: he/him
 - 📫 Find me on:
-  - Mastodon: [@johthor@social.chaotikum.org](https://social.chaotikum.org/@johthor)
-  - GitHub: [github.com/johthor](https://github.com/johthor)
-  - Codeberg: [codeberg.org/johthor](https://codeberg.org/johthor)
+  - Mastodon: <a rel="me" href="https://social.chaotikum.org/@johthor">@johthor@social.chaotikum.org</a>
+  - GitHub: <a rel="me" href="https://github.com/johthor">github.com/johthor</a>
+  - Codeberg: <a rel="me" href="https://codeberg.org/johthor">codeberg.org/johthor</a>
 
 #### 🛠️ Maintained Projects & Workshops
 - **[DomainStory-PlantUML](https://github.com/johthor/DomainStory-PlantUML)** — A PlantUML macro library to describe and document domain stories as code. Included in the PlantUML Standard Library since v1.2022.5 (updated to v0.3.1 in v1.2024.8) and listed on [domainstorytelling.org/resources](https://domainstorytelling.org/resources).
