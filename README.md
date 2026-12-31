@@ -2,6 +2,12 @@
 
 I'm a software developer originally from near Lübeck, now based in Leipzig, Germany.
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/header-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/header-light.svg">
+  <img alt="Johannes (johthor) – Code, Living Docs & Talks" src="./assets/header-light.svg">
+</picture>
+
 - 💬 Ask me about **Docs-as-Code**, **Domain Storytelling**, **PlantUML**, **AsciiDoc**, **Software Architecture**, and **Behavior-Driven Development (BDD)**
 - 👯 I’m open to collaborating on tooling and documentation in these areas
 - 😄 Pronouns: he/him

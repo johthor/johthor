@@ -1,0 +1,17 @@
+@startuml
+!include <domainstory/domainStory>
+
+skinparam backgroundColor transparent
+skinparam shadowing false
+skinparam defaultFontName "SansSerif"
+skinparam defaultFontColor #E6EDF3
+skinparam ArrowColor #8B949E
+
+Person(Dev, "Johannes\n(johthor)")
+System(Code, "Code &\nArchitecture")
+Document(Docs, "Living Docs\n& Diagrams")
+Conversation(Community, "Talks &\nOpen Source")
+
+activity(1, Dev, writes, Code, that generates, Docs)
+activity(2, Dev, shares in, Community)
+@enduml
